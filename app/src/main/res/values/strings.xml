@@ -1,0 +1,8 @@
+<resources>
+    <string name="blocked_message">%1$s is blocked during this focus session.</string>
+    <string name="this_app_fallback">This app</string>
+    <string name="app_name">Attentify</string>
+    <string name="accessibility_service_description">
+    Attentify blocks selected apps during focus sessions.
+</string>
+</resources>
